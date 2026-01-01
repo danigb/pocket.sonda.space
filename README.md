@@ -3,7 +3,11 @@
 > `sonda.space` is a file management app for musicians
 
 ```bash
+# Server
 ./pocketbase serve
+
+# App
+bun run dev
 ```
 
 ## Tech stack
